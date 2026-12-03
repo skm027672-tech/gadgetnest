@@ -1,5 +1,5 @@
 // GadgetNest service worker: caches the app shell so it opens offline.
-const CACHE = 'gadgetnest-v5';
+const CACHE = 'gadgetnest-v6';
 const SHELL = [
   './',
   './index.html',
