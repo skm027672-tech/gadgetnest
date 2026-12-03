@@ -1,0 +1,17 @@
+{
+  "name": "GadgetNest Bangladesh",
+  "short_name": "GadgetNest",
+  "description": "স্মার্ট গ্যাজেট, মোবাইল অ্যাক্সেসরিজ ও প্রযুক্তিপণ্য",
+  "id": "./",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f5f8fc",
+  "theme_color": "#07162f",
+  "lang": "bn",
+  "icons": [
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}
