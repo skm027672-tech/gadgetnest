@@ -1,13 +1,13 @@
 // GadgetNest service worker: caches the app shell so it opens offline.
-const CACHE = 'gadgetnest-v1';
+const CACHE = 'gadgetnest-v2';
 const SHELL = [
   './',
   './index.html',
-  './css/style.css',
-  './js/products.js',
-  './js/app.js',
+  './style.css',
+  './products.js',
+  './app.js',
   './manifest.webmanifest',
-  './icons/icon.svg'
+  './icon.svg'
 ];
 
 self.addEventListener('install', e => {
